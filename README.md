@@ -133,15 +133,25 @@ Treatment strategies focus on privileged access management, backup resilience, A
 
 ## 8. Project Deliverables
 
-### Operational Registers
+### Operational Register
 
 | Deliverable | Description |
 |---|---|
-| [Third-Party & Cyber Risk Register – Enhanced v2](registers/Third_Party_Cyber_Risk_Assessment_Register_Enhanced_v2.xlsx) | Recommended version featuring automated risk scoring, conservative residual risk assessment, ISO 27001:2022 and NIST CSF 2.0 mapping, and evidence governance |
-| [Enhanced Risk Register – Previous Version](registers/Third_Party_Cyber_Risk_Assessment_Register_Enhanced.xlsx) | Previous version featuring automated scoring and evidence traceability |
-| [Original Risk Register](registers/Third_Party_Cyber_Risk_Assessment_Register.xlsx) | Original baseline version retained for reference and comparison |
+| [Third-Party & Cyber Risk Register – Enhanced v2](registers/Third_Party_Cyber_Risk_Assessment_Register_Enhanced_v2.xlsx) | **Final operational workbook** integrating supplier inventory, cyber risk assessment, automated risk scoring, risk treatment planning, evidence traceability and validated framework mapping. |
 
-**Recommended workbook:** Enhanced v2.
+**Recommended version:** Enhanced v2.
+
+### Assessment Documentation
+
+| Deliverable | Description |
+|---|---|
+| [Assessment Methodology and Treatment Plan – PDF](docs/Third_Party_Cyber_Risk_Assessment_Methodology_and_Treatment_Plan.pdf) | Documents the assessment methodology, risk scoring model, supplier due diligence approach, security control evaluation and risk treatment process. |
+| [Assessment Methodology and Treatment Plan – DOCX](docs/Third_Party_Cyber_Risk_Assessment_Methodology_and_Treatment_Plan.docx) | Editable version of the assessment methodology and treatment plan. |
+| [Risk Assessment Rationale – Enhanced v2](docs/Third_Party_Cyber_Risk_Assessment_Rationale_v2.docx) | Provides scenario-level rationale for risk scoring, control effectiveness, supporting evidence, residual risk evaluation and treatment decisions. |
+
+### Previous Versions
+
+Previous workbook versions are retained in the repository for reference and comparison. **Enhanced v2 represents the consolidated and recommended version** for reviewing the assessment results and operational registers.
 
 ### Operational Registers
 
