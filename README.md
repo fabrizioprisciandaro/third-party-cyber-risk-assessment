@@ -137,9 +137,9 @@ Treatment strategies focus on privileged access management, backup resilience, A
 
 | Deliverable | Description |
 |---|---|
-| [Third-Party & Cyber Risk Register – Enhanced v2](registers/Third_Party_Cyber_Risk_Assessment_Register_Enhanced_v2.xlsx) | **Final operational workbook** integrating supplier inventory, cyber risk assessment, automated risk scoring, risk treatment planning, evidence traceability and validated framework mapping. |
+| [Third-Party & Cyber Risk Register – Enhanced v2.1](registers/Third_Party_Cyber_Risk_Assessment_Register_Enhanced_v2.1.xlsx) | **Final operational workbook** integrating supplier inventory, cyber risk assessment, automated risk scoring, risk treatment planning, evidence traceability and harmonized ISO 27001:2022 and NIST CSF 2.0 framework mapping. |
 
-**Recommended version:** Enhanced v2.
+**Recommended version:** Enhanced v2.1.
 
 ### Assessment Documentation
 
@@ -147,18 +147,11 @@ Treatment strategies focus on privileged access management, backup resilience, A
 |---|---|
 | [Assessment Methodology and Treatment Plan – PDF](docs/Third_Party_Cyber_Risk_Assessment_Methodology_and_Treatment_Plan.pdf) | Documents the assessment methodology, risk scoring model, supplier due diligence approach, security control evaluation and risk treatment process. |
 | [Assessment Methodology and Treatment Plan – DOCX](docs/Third_Party_Cyber_Risk_Assessment_Methodology_and_Treatment_Plan.docx) | Editable version of the assessment methodology and treatment plan. |
-| [Risk Assessment Rationale – Enhanced v2](docs/Third_Party_Cyber_Risk_Assessment_Rationale_v2.docx) | Provides scenario-level rationale for risk scoring, control effectiveness, supporting evidence, residual risk evaluation and treatment decisions. |
+| [Risk Assessment Rationale – Enhanced v2.1](docs/Third_Party_Cyber_Risk_Assessment_Rationale_v2.1.docx) | Provides scenario-level rationale for risk scoring, control effectiveness, supporting evidence, residual risk evaluation and treatment decisions. |
 
 ### Previous Versions
 
-Previous workbook versions are retained in the repository for reference and comparison. **Enhanced v2 represents the consolidated and recommended version** for reviewing the assessment results and operational registers.
-
-### Operational Registers
-
-| Deliverable | Description |
-|---|---|
-| [Third-Party & Cyber Risk Register – Enhanced XLSX](registers/Third_Party_Cyber_Risk_Assessment_Register_Enhanced.xlsx) | Enhanced operational workbook featuring automated risk scoring, supplier inventory, evidence traceability, framework mapping and risk treatment plan |
-| [Original Risk Register – XLSX](registers/Third_Party_Cyber_Risk_Assessment_Register.xlsx) | Original version retained for reference and comparison |
+Previous workbook and documentation versions are retained in the repository for reference and comparison. **Enhanced v2.1 represents the consolidated and recommended version** for reviewing the assessment results and operational registers.
 
 ## 9. Key Competencies Demonstrated
 
