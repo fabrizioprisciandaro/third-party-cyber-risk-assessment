@@ -4,6 +4,9 @@
 
 > A practical Third-Party Risk Management (TPRM) case study aligned with ISO/IEC 27001:2022 and NIST Cybersecurity Framework (CSF) 2.0.
 
+<p align="center">
+  <img src="docs/Portfolio_Preview_GitHub.png" alt="Third-Party Cyber Risk Assessment Portfolio Preview" width="100%">
+</p>
 ---
 
 ## 1. Project Overview
